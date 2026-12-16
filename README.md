@@ -1,3 +1,4 @@
+![]([https://t.stormnetwork.org/gh/bpc-readme.svg](https://t.stormnetwork.org/gh/bpc-readme.svg))
 # Bypass Paywalls Clean for Firefox
 
 This is a mirror of the latest available **Bypass Paywalls Clean (BPC)** extension for **Firefox-based web browsers**, maintained from magnolia1234's upstream BPC [project](https://gitflic.ru/project/magnolia1234/bpc_uploads).
